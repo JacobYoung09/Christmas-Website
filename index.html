@@ -1,32 +1,170 @@
 <!DOCTYPE html>
 <html lang="en">
+
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <link rel="stylesheet" href="style.css">
-    <link rel="icon" type="favicon.png" sizes="32x32" href="/favicon-32x32.png">
+    <script src="script.js" defer></script>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Roboto:ital,wght@0,100..900;1,100..900&display=swap" rel="stylesheet">
     <title>Christmas Website</title>
 </head>
+
 <body>
     <header id="header">
-        <ul>
-            <a href="#">Home</a>
-            <a href="#">Quiz</a>
-            <a href="#">Wishlist</a>
-            <a href="#">Challenges</a>
-        </ul>
+        <nav aria-label="Main navigation">
+            <ul>
+                <li><a href="#hero">Home</a></li>
+                <li><a href="#quiz">Quiz</a></li>
+                <li><a href="#wishlist">Wishlist</a></li>
+                <li><a href="#challenges">Challenges</a></li>
+            </ul>
+        </nav>
     </header>
     <main>
         <section id="hero">
             <h1>Merry Christmas!</h1>
+            <p>Celebrate the season with a Christmas quiz, a wishlist, and festive games.</p>
             <div class="jake-stack">
                 <img src="jake.webp" alt="Christmas Photo" class="jake1">
                 <img src="jake2.png" alt="Second Christmas Photo" class="jake2">
             </div>
         </section>
+        <section id="quiz">
+            <h2>Christmas Quiz</h2>
+            <form>
+                <label for="fname">First name:</label><br>
+                <input type="text" id="fname" name="fname" value="John"><br>
+                <label for="lname">Last name:</label><br>
+                <input type="text" id="lname" name="lname" value="Doe"><br><br>
+
+
+                <fieldset>
+                    <legend>1. Which reindeer has a red nose?</legend>
+                    <label>
+                        <input type="radio" name="question1" value="Rudolph" required> Rudolph
+                    </label><br>
+                    <label>
+                        <input type="radio" name="question1" value="Comet"> Comet
+                    </label><br>
+                    <label>
+                        <input type="radio" name="question1" value="Vixen"> Vixen
+                    </label>
+                </fieldset>
+
+                <fieldset>
+                    <legend>2. What is Santa Clauses real name?</legend>
+                    <label>
+                        <input type="radio" name="question2" value="Dave Druke" required> Dave Druke
+                    </label><br>
+                    <label>
+                        <input type="radio" name="question2" value="Caleb Mitchel"> Caleb Mitchel
+                    </label><br>
+                    <label>
+                        <input type="radio" name="question2" value="Saint Nicholas"> Saint Nicholas
+                    </label>
+                </fieldset>
+                <fieldset>
+                    <legend>3. What do people traditionally put on top of a Christmas tree?</legend>
+                    <label>
+                        <input type="radio" name="question3" value="A star" required> A star
+                    </label><br>
+                    <label>
+                        <input type="radio" name="question3" value="A football"> A football
+                    </label><br>
+                    <label>
+                        <input type="radio" name="question3" value="A hat"> A hat
+                    </label>
+                </fieldset>
+
+                <fieldset>
+                    <legend>4. What do people leave out for Santa?</legend>
+                    <label>
+                        <input type="radio" name="question4" value="Pizza and water" required> Pizza and water
+                    </label><br>
+                    <label>
+                        <input type="radio" name="question4" value="Milk and cookies"> Milk and cookies
+                    </label><br>
+                    <label>
+                        <input type="radio" name="question4" value="Burgers and chips"> Burgers and chips
+                    </label>
+                </fieldset>
+                <fieldset>
+                    <legend>5. Which country is credited with starting the tradition of decorating Christmas trees?
+                    </legend>
+                    <label>
+                        <input type="radio" name="question5" value="France" required> France
+                    </label><br>
+                    <label>
+                        <input type="radio" name="question5" value="Germany"> Germany
+                    </label><br>
+                    <label>
+                        <input type="radio" name="question5" value="Norway"> Norway
+                    </label>
+                </fieldset>
+                <fieldset>
+                    <legend>6. In the film Home Alone, where is the McCallister family going on holiday?</legend>
+                    <label>
+                        <input type="radio" name="question6" value="Paris" required> Paris
+                    </label><br>
+                    <label>
+                        <input type="radio" name="question6" value="New York"> New York
+                    </label><br>
+                    <label>
+                        <input type="radio" name="question6" value="Rome"> Rome
+                    </label>
+                </fieldset>
+
+
+
+                <input type="submit" value="Submit">
+
+            </form>
+            <p id="quiz-result" aria-live="polite"></p>
+        </section>
+        <section id="wishlist" aria-labelledby="wishlist-title">
+            <h2 id="wishlist-title">Christmas Wishlist</h2>
+            <p>Add the things you would love for Christmas.</p>
+            <form id="wishlist-form">
+                <label for="wishlist-item">Wishlist item:</label>
+                <input type="text" id="wishlist-item" name="wishlist-item" maxlength="100" required>
+                <button type="submit">Add to wishlist</button>
+            </form>
+            <p id="wishlist-empty">Your wishlist is empty for now.</p>
+            <ul id="wishlist-items" aria-live="polite"></ul>
+        </section>
+        <section id="challenges" aria-labelledby="challenges-title">
+            <h2 id="challenges-title">Christmas Challenges</h2>
+            <p>Spin the wheel to choose a festive mini-game. Your game will open full screen!</p>
+            <div class="wheel-wrap">
+                <div class="wheel-pointer" aria-hidden="true"></div>
+                <div id="game-wheel" role="img" aria-label="A wheel with Catch, Memory, Word Scramble, and Reaction mini-games">
+                    <span class="wheel-label wheel-label-catch">Catch</span>
+                    <span class="wheel-label wheel-label-memory">Memory</span>
+                    <span class="wheel-label wheel-label-scramble">Word<br>Scramble</span>
+                    <span class="wheel-label wheel-label-reaction">Reaction</span>
+                    <span class="wheel-center" aria-hidden="true">🎄</span>
+                </div>
+                <button type="button" id="spin-wheel">Spin the wheel</button>
+            </div>
+            <p id="wheel-result" aria-live="polite">Ready to play?</p>
+        </section>
     </main>
+    <dialog id="game-dialog" aria-labelledby="game-title">
+        <div class="game-dialog-header">
+            <div>
+                <p id="game-category">CHRISTMAS MINI-GAME</p>
+                <h2 id="game-title">Let's play!</h2>
+            </div>
+            <button type="button" id="close-game" aria-label="Close mini-game">×</button>
+        </div>
+        <div id="game-play-area"></div>
+    </dialog>
     <footer>
 
     </footer>
 </body>
+
 </html>
