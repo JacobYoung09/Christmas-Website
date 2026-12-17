@@ -1,0 +1,66 @@
+body{
+    margin: 0;
+    background-color: #E8DCC2;
+}
+#header{
+    background-color: #8C2F39;
+    height: 60px;
+    display: flex;
+}
+#header a{
+    color: #6E8B74;
+    text-decoration: none;
+    padding: 20px;
+    margin: 30px;
+    border-radius: 50px;
+}
+#header a:hover{
+    color: #B9A44C;
+    background-color: #9a2531;
+}
+#hero{
+    border-radius: 20px;
+    background-color: #e9e2d2;
+    margin: 50px;
+    height: 500px;
+    box-sizing: border-box;
+    padding: 20px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+}
+#hero h1{
+    color: #3A3226;
+    margin: 0 0 12px;
+}
+.jake-stack{
+    position: relative;
+    width: min(100%, 440px);
+    flex: 1;
+    min-height: 0;
+    max-width: 100%;
+    margin: 0 auto;
+}
+.jake-stack img{
+    position: absolute;
+    inset: 0;
+    display: block;
+    width: 100%;
+    height: 100%;
+    object-fit: contain;
+    transition: opacity 180ms ease-in-out;
+}
+.jake1{
+    opacity: 1;
+    z-index: 1;
+}
+.jake2{
+    opacity: 0;
+}
+.jake-stack:hover .jake1{
+    opacity: 0;
+}
+.jake-stack:hover .jake2{
+    opacity: 1;
+}

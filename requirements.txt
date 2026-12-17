@@ -1,0 +1,22 @@
+Section 	Requirements 
+🏠 Homepage 	Festive welcome, navigation, images and introduction 
+🎮 Christmas Quiz 	Interactive quiz containing at least five questions 
+🎁 Christmas Wishlist 	Users can add and remove items from a wishlist 
+❄️ Festive Challenges 	Randomly generate Christmas challenges for users 
+ 
+Additional technical requirements
+ 
+Your website must:
+Use semantic HTML5 elements.
+Use an external CSS stylesheet.
+Include JavaScript functionality.
+Have a consistent festive colour scheme.
+Be responsive for desktop and mobile.
+Include a functioning navigation menu.
+Provide appropriate feedback when users interact with features.
+Website Development Prizes:
+🎨 Best Website Design
+💻 Best JavaScript Functionality
+🎮 Most Entertaining Website
+📱 Best Responsive Design
+🏆 Best Overall Website
